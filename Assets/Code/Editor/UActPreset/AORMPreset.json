@@ -1,0 +1,9 @@
+{
+	"Dictionary<string, string>":
+	{
+		"_BaseColor": "BaseColor",
+		"_Normal": "Normal",
+		"_AORM": "AORM",
+		"_Emission": "Emission"
+	}
+}

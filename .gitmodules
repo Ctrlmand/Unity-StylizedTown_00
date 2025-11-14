@@ -1,0 +1,3 @@
+[submodule "Assets/Code/Editor/UAct"]
+	path = Assets/Code/Editor/UAct
+	url = https://github.com/Ctrlmand/UAct
